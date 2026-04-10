@@ -1,0 +1,5 @@
+{
+  "name": "Academic Reference Verifier_beta",
+  "description": "Verify pasted academic references against external scholarly metadata sources.",
+  "requestFramePermissions": []
+}
